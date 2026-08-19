@@ -20,6 +20,7 @@ Les rappels sonnent même si l’app est fermée.
 - **Déplié** : navigation à gauche, journal à droite
 - **Flex (à moitié plié)** : compte à rebours au-dessus de la charnière, bouton en dessous
 - Pliage / dépliage sans perdre le minuteur
+- **Compte à rebours dans la barre de notification** One UI (reste affiché, même app fermée)
 
 ## Play Store
 
